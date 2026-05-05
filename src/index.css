@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-surface: #051424;
+  --color-surface-dim: #051424;
+  --color-surface-bright: #2c3a4c;
+  --color-surface-container-lowest: #010f1f;
+  --color-surface-container-low: #0d1c2d;
+  --color-surface-container: #122131;
+  --color-surface-container-high: #1c2b3c;
+  --color-surface-container-highest: #273647;
+  
+  --color-on-surface: #d4e4fa;
+  --color-on-surface-variant: #c6c6cd;
+  
+  --color-primary: #c0c6de;
+  --color-secondary: #89ceff;
+  --color-secondary-container: #00a2e6;
+  
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+}
+
+@layer base {
+  body {
+    @apply bg-surface-container-lowest text-on-surface font-sans antialiased min-h-screen;
+    background-image: 
+      radial-gradient(at 0% 0%, #051424 0%, transparent 50%), 
+      radial-gradient(at 50% 0%, #122131 0%, transparent 50%), 
+      radial-gradient(at 100% 0%, #00344e 0%, transparent 50%);
+    background-attachment: fixed;
+  }
+}
+
+.glass-card {
+  @apply backdrop-blur-xl bg-white/5 border border-white/10 shadow-2xl;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
